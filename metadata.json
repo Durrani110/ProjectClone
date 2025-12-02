@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Project Manager",
+  "description": "A comprehensive project management tool featuring Kanban boards, Gantt charts, bug tracking, and resource estimation. Operates as a single-page application with local state simulation.",
+  "requestFramePermissions": []
+}
